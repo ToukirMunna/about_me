@@ -1,58 +1,163 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="en">
 
 <head>
   <meta charset="utf-8">
-  <title>Toukir' Site</title>
-  <link rel="stylesheet" href="css/styles.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Toukir Ahmed | Web Developer</title>
+  <meta name="description" content="Personal portfolio of Toukir Ahmed — full-stack web developer focused on clean design, modern web applications, and continuous learning.">
+  <meta property="og:title" content="Toukir Ahmed | Web Developer">
+  <meta property="og:description" content="Full-stack web developer building clean, responsive web applications.">
+  <meta property="og:type" content="website">
   <link rel="icon" href="images/icon.ico">
-  <link href="https://fonts.googleapis.com/css2?family=Josefin+Slab:wght@100&family=Prata&family=Yanone+Kaffeesatz:wght@200&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
-  <div class="top-section">
-    <h1>Hi I'm Toukir</h1>
-    <h3>a <span>pro</span>grammar</h3>
-    <img src="images/mountain.png" alt="mountain">
-    <img class="top-cloud" src="images/cloud.png" alt="cloud">
-    <img class="bottom-cloud" src="images/cloud.png" alt="cloud">
-  </div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Toukir Ahmed
+      </a>
 
-  <div class="middle-section">
-    <div class="profile">
-      <img height="200px" width="200px" src="images/toukir.png" alt="Toukir's Photo">
-      <h2 class="h3-intro">Hello</h2>
-      <p class="intro">I'm Toukir. A front-end and back-end web developer. I have recently completed my web desiging course and now I am willing to pursue a life with it. I don't know whether I will be able or not, but I will try my best. Thanks</p>
-    </div>
-    <hr>
-    <div class="skills">
-      <h2>My Skills</h2>
-      <div class="skill-row1">
-        <img class="code-img" src="https://media.giphy.com/media/5eLDrEaRGHegx2FeF2/giphy.gif" alt="coding">
-        <h3>Design & Development</h3>
-        <p>I started learning to code when I was 12 years old because I wanted to make my own video games. Over time, I have gained a wealth of experience designing and developing mobile and web applications.</p>
-      </div>
-      <div class="skill-row2">
-        <img class="studying-img" src="https://media.giphy.com/media/vY0M7hs2II79TNMEwt/giphy.gif" alt="studying">
-        <h3>Reading All Night</h3>
-        <p>I can read all night long. No matter what the weather is, I can study. What a joke it is... Man... can you see gif? It's really cool. What a joke...</p>
-      </div>
-    </div>
-    <hr>
-    <div class="contact-me">
-      <h2>Get in Touch</h2>
-      <h3>If you love hot wings as much as I do.</h3>
-      <p class="contact-message">Love hot wings as much as I do? Let's talk about how awesome they are! We can code while we eat hot wings!</p>
-      <a class="btn" href="mailto:toukirahmedmunna@gmail.com">Contact me</a>
-    </div>
-  </div>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="contact_me.html">Contact</a></li>
+        </ul>
+      </nav>
 
-  <div class="bottom-section">
-    <a class="footer-link" href="https://www.linkedin.com/in/ToukirMunna/">LinkedIn</a>
-    <a class="footer-link" href="https://twitter.com/Toukir_A_Munna">Twitter</a>
-    <a class="footer-link" href="https://www.facebook.com/toukirahmedmunna/">Facebook</a>
-    <p class="copyright">© 2021 Toukir Ahmed</p>
-  </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            Open to web development projects
+          </div>
+          <h1>Hi, I'm Toukir Ahmed</h1>
+          <p class="hero-role">a <span class="pro-underline">pro</span>grammer &amp; full-stack web developer</p>
+          <p class="hero-bio">
+            I design and build responsive front-end and back-end web applications. I care about clean interfaces, practical architecture, and steadily sharpening my craft with every project I ship.
+          </p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="contact_me.html">Get in Touch</a>
+            <a class="btn btn-secondary" href="https://github.com/ToukirMunna" target="_blank" rel="noopener noreferrer">View GitHub</a>
+            <a class="btn btn-secondary" href="hobbies.html">My Hobbies</a>
+          </div>
+        </div>
+
+        <div class="hero-avatar-wrap">
+          <div class="avatar-frame">
+            <img class="avatar-img" src="images/toukir-avatar.jpg" width="260" height="260" alt="Portrait of Toukir Ahmed">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">What I Do</span>
+          <h2>Skills &amp; Focus Areas</h2>
+          <p>Combining visual design sensibility with solid engineering fundamentals across the web stack.</p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+            </div>
+            <h3>Front-End Design &amp; UI</h3>
+            <p>Building fast, responsive, accessible interfaces with semantic HTML, modern CSS layouts, and interactive JavaScript.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <h3>Full-Stack Development</h3>
+            <p>Connecting clean front-end experiences with reliable back-end logic, data models, and version-controlled workflows.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+              </svg>
+            </div>
+            <h3>Deep Learning &amp; Curiosity</h3>
+            <p>Dedicated late-night reader and self-taught builder who enjoys picking up new languages, tools, and engineering patterns.</p>
+          </article>
+        </div>
+
+        <ul class="pill-list reveal" aria-label="Core technologies">
+          <li class="pill">HTML5</li>
+          <li class="pill">CSS3</li>
+          <li class="pill">JavaScript</li>
+          <li class="pill">TypeScript</li>
+          <li class="pill">Responsive UI</li>
+          <li class="pill">Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="cta-card reveal">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2>Let's Build Something Together</h2>
+          <p>Whether you have a project idea, want to collaborate on web development, or just want to say hello, my inbox is open.</p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="contact_me.html">Send a Message</a>
+            <button class="btn btn-secondary" type="button" data-copy-email="toukirahmedmunna@gmail.com">Copy Email</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; <span id="year">2026</span> Toukir Ahmed. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://github.com/ToukirMunna" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ToukirMunna/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com/Toukir_A_Munna" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.facebook.com/toukirahmedmunna/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
 </body>
 
 </html>

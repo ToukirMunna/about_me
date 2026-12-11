@@ -1,20 +1,128 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <title>Contact form</title>
-    <link rel="stylesheet" href="css/styles.css">
-  </head>
-  <body>
-    <h3>Fill the form to contact me:</h3>
-    <form class="" action="mailto:toukirahmed@gmail.com" method="post" enctype="text/plain">
-      <label for="">Your Name:</label>
-      <input type="text" name="NAME" value=""><br>
-      <label for="">Your Email:</label>
-      <input type="email" name="MAIL" value=""><br>
-      <label for="">Your message:</label><br>
-      <textarea name="Message" rows="10" cols="30"></textarea><br>
-      <input type="submit" name="" value="Send">
-    </form>
-  </body>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Toukir Ahmed</title>
+  <meta name="description" content="Get in touch with Toukir Ahmed via email or social media.">
+  <link rel="icon" href="images/icon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-dot" aria-hidden="true"></span>
+        Toukir Ahmed
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="hobbies.html">Hobbies</a></li>
+          <li><a href="contact_me.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle color theme"></button>
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Contact</span>
+        <h1>Get in Touch</h1>
+        <p>Have a question, project idea, or collaboration in mind? Send a message directly or connect on social media.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="card reveal">
+          <h3>Direct Channels</h3>
+          <p>The fastest way to reach me is via email or LinkedIn.</p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <div>
+                <span class="info-label">Email</span>
+                <a class="info-value" href="mailto:toukirahmedmunna@gmail.com">toukirahmedmunna@gmail.com</a>
+              </div>
+              <button class="btn btn-secondary" type="button" data-copy-email="toukirahmedmunna@gmail.com" style="padding: 8px 14px; font-size: 0.85rem;">Copy</button>
+            </div>
+
+            <div class="info-item">
+              <div>
+                <span class="info-label">GitHub</span>
+                <a class="info-value" href="https://github.com/ToukirMunna" target="_blank" rel="noopener noreferrer">github.com/ToukirMunna</a>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div>
+                <span class="info-label">LinkedIn</span>
+                <a class="info-value" href="https://www.linkedin.com/in/ToukirMunna/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ToukirMunna</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <h3>Send a Message</h3>
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="sender-name">Your Name</label>
+              <input class="form-control" id="sender-name" name="name" type="text" placeholder="Jane Doe" autocomplete="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email">Your Email</label>
+              <input class="form-control" id="sender-email" name="email" type="email" placeholder="jane@example.com" autocomplete="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message">Message</label>
+              <textarea class="form-control" id="sender-message" name="message" placeholder="Tell me about your project or message..." required></textarea>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Compose Email</button>
+            <p class="form-hint">Opens your default email app pre-filled with your message.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="copyright">&copy; <span id="year">2026</span> Toukir Ahmed. All rights reserved.</p>
+      <div class="social-links">
+        <a href="https://github.com/ToukirMunna" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/ToukirMunna/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://twitter.com/Toukir_A_Munna" target="_blank" rel="noopener noreferrer">Twitter</a>
+        <a href="https://www.facebook.com/toukirahmedmunna/" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="js/main.js"></script>
+</body>
+
 </html>
